@@ -3,8 +3,10 @@ import SkipLink from './SkipLink.jsx'
 import Header from './Header.jsx'
 import Footer from './Footer.jsx'
 import useReveal from '../../lib/useReveal.js'
+import useScrollToTop from '../../lib/useScrollToTop.js'
 
 export default function Layout() {
+  useScrollToTop()
   useReveal()
   return (
     <div className="flex min-h-dvh flex-col">
