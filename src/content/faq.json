@@ -1,7 +1,7 @@
 {
   "_help": "Text for the FAQ page. Replace every [bracketed] value.",
   "seo": {
-    "title": "Frequently Asked Questions | [Firm name]",
+    "title": "Frequently Asked Questions | RS Legal Group and Associates",
     "description": "[Under 160 characters]"
   },
   "heading": "[Heading for the FAQ page]",
@@ -20,7 +20,7 @@
       "answer": "[Answer]"
     },
     {
-      "question": "[Question, e.g. about what the free consultation includes]",
+      "question": "[Question, e.g. about what happens at a first consultation]",
       "answer": "[Answer]"
     },
     {

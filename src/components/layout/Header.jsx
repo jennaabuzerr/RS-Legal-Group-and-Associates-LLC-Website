@@ -8,7 +8,7 @@ import PhoneIcon from './PhoneIcon.jsx'
 
 // Burgundy underline slides in on hover/focus and stays on the current page.
 const navLinkClass = ({ isActive }) =>
-  `relative py-2 text-[0.95rem] font-medium no-underline transition-colors duration-200 ` +
+  `relative py-2 text-[0.95rem] font-medium whitespace-nowrap no-underline transition-colors duration-200 ` +
   `after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:bg-burgundy-700 ` +
   `after:transition-transform after:duration-300 hover:after:scale-x-100 focus-visible:after:scale-x-100 ${
     isActive ? 'text-burgundy-700 after:scale-x-100' : 'text-navy-900 hover:text-burgundy-700 after:scale-x-0'
@@ -63,12 +63,12 @@ export default function Header() {
   return (
     <header className={`sticky top-0 z-40 border-b bg-ivory transition-[box-shadow,border-color] duration-300 ${scrolled ? 'border-transparent shadow-[0_6px_24px_-12px_rgb(18_33_59/0.3)]' : 'border-line'}`}>
       <div className={`mx-auto flex h-16 max-w-content items-center justify-between gap-4 px-4 transition-[height] duration-300 sm:px-6 lg:px-8 ${scrolled ? 'lg:h-16' : 'lg:h-20'}`}>
-        <Link to="/" className="font-serif text-lg leading-tight font-semibold text-navy-900 no-underline hover:text-navy-900 sm:text-xl">
+        <Link to="/" className="font-serif text-lg leading-tight font-semibold text-navy-900 no-underline hover:text-navy-900 sm:text-xl lg:whitespace-nowrap xl:text-lg">
           {site.firmName}
         </Link>
 
         <nav aria-label="Main" className="hidden lg:block">
-          <ul className="flex items-center gap-7">
+          <ul className="flex items-center gap-6 xl:gap-5">
             {nav.main.map((item) => (
               <li key={item.to}><NavLink to={item.to} className={navLinkClass}>{item.label}</NavLink></li>
             ))}
@@ -78,14 +78,14 @@ export default function Header() {
         <div className="flex items-center gap-2 sm:gap-4">
           <PhoneLink
             phone={site.phone}
-            className="inline-flex min-h-10 items-center gap-2 font-semibold text-navy-900 no-underline hover:text-burgundy-700"
+            className="inline-flex min-h-10 items-center gap-2 font-semibold whitespace-nowrap text-navy-900 no-underline hover:text-burgundy-700"
           >
             <PhoneIcon />
-            <span className="sr-only sm:not-sr-only">{site.phone}</span>
+            <span className="sr-only sm:not-sr-only sm:whitespace-nowrap lg:sr-only xl:not-sr-only xl:whitespace-nowrap">{site.phone}</span>
             <span className="sm:hidden">Call</span>
           </PhoneLink>
           <span className="hidden sm:block">
-            <Button to="/contact" size="sm">{site.consultationLabel}</Button>
+            <Button to="/contact" size="sm" className="whitespace-nowrap">{site.consultationLabel}</Button>
           </span>
           <button
             ref={menuButton}

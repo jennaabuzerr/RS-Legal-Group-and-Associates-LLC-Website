@@ -61,6 +61,7 @@ export function legalServiceSchema({ practiceAreas = [], attorneys = [] } = {}) 
       postalCode: a.zip,
       addressCountry: 'US',
     },
+    containedInPlace: a.locatedIn ? { '@type': 'Place', name: a.locatedIn } : undefined,
     geo: site.geo.latitude != null ? { '@type': 'GeoCoordinates', latitude: site.geo.latitude, longitude: site.geo.longitude } : undefined,
     areaServed: site.serviceArea,
     openingHoursSpecification: site.hours

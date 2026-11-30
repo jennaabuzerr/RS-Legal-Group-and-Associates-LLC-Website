@@ -1,78 +1,92 @@
 {
-  "_help": "One entry per attorney. Each gets a bio page at /attorneys/<slug>. Put headshots in public/images/attorneys/ and set 'photo' to e.g. /images/attorneys/jane-doe.webp. Only list credentials the attorney confirms.",
+  "_help": "One entry per attorney. Each gets a bio page at /attorneys/<slug>. Put headshots in public/images/attorneys/ and set 'photo' to e.g. /images/attorneys/raed-shalabi.webp. Only list credentials the attorney confirms.",
   "page": {
     "seo": {
-      "title": "Our Attorneys | [Firm name], [City], [State]",
+      "title": "Our Attorneys | RS Legal Group and Associates, Orland Park, IL",
       "description": "[Under 160 characters introducing the firm's attorneys.]"
     },
     "heading": "[Heading for the attorneys page]",
     "intro": "[One or two sentences about the attorneys and how they work with clients.]",
     "cta": {
       "heading": "[Closing call to action]",
-      "body": "[One sentence inviting the visitor to call or request a free consultation.]"
+      "body": "[One sentence inviting the visitor to call or request a consultation.]"
     }
   },
   "items": [
     {
-      "slug": "attorney-1",
-      "name": "[Attorney name]",
-      "title": "[Title, e.g. Founding Partner]",
+      "slug": "raed-shalabi",
+      "name": "Raed A. Shalabi",
+      "title": "Principal Attorney",
       "photo": null,
-      "photoAlt": "[Attorney name], [title]",
-      "summary": "[One sentence for the attorney card.]",
+      "photoAlt": "Raed A. Shalabi, Principal Attorney",
+      "summary": "Raed Shalabi has been licensed to practice law in Illinois since 2006 and leads the firm's office in Orland Park.",
       "bio": [
-        "[Bio paragraph 1]",
-        "[Bio paragraph 2]"
+        "Raed A. Shalabi has been licensed to practice law in Illinois since 2006. He is the principal attorney at the firm's office in Orland Park, where he works with clients from across the southwest Chicago suburbs.",
+        "[Bio paragraph 2: how Raed works with clients, in his own words.]"
       ],
       "practiceAreas": [
-        "[Practice area 1]",
-        "[Practice area 2]",
-        "[Practice area 3]"
+        "Real Estate",
+        "Personal Injury",
+        "Divorce and Family",
+        "Criminal Defense",
+        "Foreclosure",
+        "Business"
       ],
       "education": [
         {
           "school": "[Law school]",
-          "degree": "[J.D.]",
+          "degree": "J.D.",
           "year": "[Year]"
         }
       ],
       "barAdmissions": [
-        "[State bar admission]"
+        "Illinois, 2006"
       ],
+      "honors": [],
       "memberships": [
-        "[Professional association]"
+        "[Professional association, if any]"
       ],
       "email": null
     },
     {
-      "slug": "attorney-2",
-      "name": "[Attorney name]",
-      "title": "[Title, e.g. Founding Partner]",
+      "slug": "fatima-abuzerr",
+      "name": "Fatima Abuzerr",
+      "title": "Attorney",
       "photo": null,
-      "photoAlt": "[Attorney name], [title]",
-      "summary": "[One sentence for the attorney card.]",
+      "photoAlt": "Fatima Abuzerr, Attorney",
+      "summary": "Fatima Abuzerr is a civil litigation attorney who joined the firm in 2022.",
       "bio": [
-        "[Bio paragraph 1]",
-        "[Bio paragraph 2]"
+        "Fatima Abuzerr joined the firm in February 2022 and focuses on civil litigation, representing plaintiffs. Before joining the firm, she was an associate attorney at Moll Law Group.",
+        "During law school she was a law intern in the felony division of the Cook County Public Defender's Office and a summer law clerk at Bock & Hatch, LLC. Before law school, she worked as a legal assistant at Codilis & Associates, P.C.",
+        "She earned her J.D. in 2020 from The John Marshall Law School, now the University of Illinois Chicago School of Law. She holds a bachelor's degree in criminal justice from Saint Xavier University, with minors in psychology and Middle Eastern studies."
       ],
       "practiceAreas": [
-        "[Practice area 1]",
-        "[Practice area 2]",
-        "[Practice area 3]"
+        "Real Estate",
+        "Personal Injury",
+        "Divorce and Family",
+        "Criminal Defense",
+        "Foreclosure",
+        "Business"
       ],
       "education": [
         {
-          "school": "[Law school]",
-          "degree": "[J.D.]",
-          "year": "[Year]"
+          "school": "The John Marshall Law School (now UIC School of Law)",
+          "degree": "J.D.",
+          "year": "2020"
+        },
+        {
+          "school": "Saint Xavier University",
+          "degree": "Bachelor's degree, Criminal Justice",
+          "year": "2016"
         }
       ],
       "barAdmissions": [
-        "[State bar admission]"
+        "Illinois"
       ],
-      "memberships": [
-        "[Professional association]"
+      "honors": [
+        "Super Lawyers Rising Stars, 2026–2027"
       ],
+      "memberships": [],
       "email": null
     }
   ]

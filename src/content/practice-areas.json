@@ -2,23 +2,47 @@
   "_help": "One entry per practice area. Each entry gets its own page at /practice-areas/<slug>. 'slug' is the web address: lowercase words joined by hyphens, e.g. family-law. Add or remove entries freely.",
   "page": {
     "seo": {
-      "title": "Practice Areas | [Firm name], [City], [State]",
+      "title": "Practice Areas | RS Legal Group and Associates, Orland Park, IL",
       "description": "[Under 160 characters: the legal areas the firm handles and the city it serves.]"
     },
     "heading": "[Heading for the practice areas page]",
     "intro": "[One or two sentences introducing the kinds of matters the firm handles.]",
     "cta": {
       "heading": "[Not sure which area fits your situation?]",
-      "body": "[One sentence inviting the visitor to call or request a free consultation.]"
+      "body": "[One sentence inviting the visitor to call or request a consultation.]"
     }
   },
   "items": [
     {
-      "slug": "practice-area-1",
-      "title": "[Practice area 1]",
-      "summary": "[One or two sentences for the card on the Home and Practice Areas pages.]",
+      "slug": "real-estate",
+      "title": "Real Estate",
+      "summary": "Closings and transactions for buyers and sellers, from contract review to the closing table.",
       "seo": {
-        "title": "[Practice area 1] Lawyer in [City], [State]",
+        "title": "Real Estate Lawyer in Orland Park, IL",
+        "description": "[Under 160 characters describing this practice area and the city.]"
+      },
+      "body": [
+        "[Practice area description, paragraph 1]",
+        "[Paragraph 2]"
+      ],
+      "helpWith": [
+        "Home purchases and sales",
+        "Real estate closings",
+        "Contract and inspection review"
+      ],
+      "faqs": [
+        {
+          "question": "[Common question about this area]",
+          "answer": "[Answer]"
+        }
+      ]
+    },
+    {
+      "slug": "personal-injury",
+      "title": "Personal Injury",
+      "summary": "Help for people injured in accidents who need to pursue a claim against an insurance company or the party at fault.",
+      "seo": {
+        "title": "Personal Injury Lawyer in Orland Park, IL",
         "description": "[Under 160 characters describing this practice area and the city.]"
       },
       "body": [
@@ -38,11 +62,35 @@
       ]
     },
     {
-      "slug": "practice-area-2",
-      "title": "[Practice area 2]",
-      "summary": "[One or two sentences for the card on the Home and Practice Areas pages.]",
+      "slug": "divorce-and-family",
+      "title": "Divorce and Family",
+      "summary": "Divorce, separation and other family matters, handled with discretion.",
       "seo": {
-        "title": "[Practice area 2] Lawyer in [City], [State]",
+        "title": "Divorce and Family Lawyer in Orland Park, IL",
+        "description": "[Under 160 characters describing this practice area and the city.]"
+      },
+      "body": [
+        "[Practice area description, paragraph 1]",
+        "[Paragraph 2]"
+      ],
+      "helpWith": [
+        "Divorce and separation",
+        "Child support",
+        "[Matter type]"
+      ],
+      "faqs": [
+        {
+          "question": "[Common question about this area]",
+          "answer": "[Answer]"
+        }
+      ]
+    },
+    {
+      "slug": "criminal-defense",
+      "title": "Criminal Defense",
+      "summary": "Representation for people facing criminal charges. [Add the kinds of cases the firm handles.]",
+      "seo": {
+        "title": "Criminal Defense Lawyer in Orland Park, IL",
         "description": "[Under 160 characters describing this practice area and the city.]"
       },
       "body": [
@@ -62,11 +110,35 @@
       ]
     },
     {
-      "slug": "practice-area-3",
-      "title": "[Practice area 3]",
-      "summary": "[One or two sentences for the card on the Home and Practice Areas pages.]",
+      "slug": "foreclosure",
+      "title": "Foreclosure",
+      "summary": "Guidance for homeowners facing foreclosure who want to understand their options.",
       "seo": {
-        "title": "[Practice area 3] Lawyer in [City], [State]",
+        "title": "Foreclosure Lawyer in Orland Park, IL",
+        "description": "[Under 160 characters describing this practice area and the city.]"
+      },
+      "body": [
+        "[Practice area description, paragraph 1]",
+        "[Paragraph 2]"
+      ],
+      "helpWith": [
+        "[Matter type]",
+        "[Matter type]",
+        "[Matter type]"
+      ],
+      "faqs": [
+        {
+          "question": "[Common question about this area]",
+          "answer": "[Answer]"
+        }
+      ]
+    },
+    {
+      "slug": "business",
+      "title": "Business",
+      "summary": "Legal help for business owners. [Add the kinds of business matters the firm handles.]",
+      "seo": {
+        "title": "Business Lawyer in Orland Park, IL",
         "description": "[Under 160 characters describing this practice area and the city.]"
       },
       "body": [
