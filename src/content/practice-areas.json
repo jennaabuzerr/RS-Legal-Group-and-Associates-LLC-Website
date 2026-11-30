@@ -3,13 +3,13 @@
   "page": {
     "seo": {
       "title": "Practice Areas | RS Legal Group and Associates, Orland Park, IL",
-      "description": "[Under 160 characters: the legal areas the firm handles and the city it serves.]"
+      "description": "Real estate, personal injury, divorce and family, criminal defense, foreclosure and business law in Orland Park, Illinois."
     },
-    "heading": "[Heading for the practice areas page]",
-    "intro": "[One or two sentences introducing the kinds of matters the firm handles.]",
+    "heading": "How we can help",
+    "intro": "Our attorneys handle a range of matters for individuals, families and small businesses in Orland Park and the southwest suburbs.",
     "cta": {
-      "heading": "[Not sure which area fits your situation?]",
-      "body": "[One sentence inviting the visitor to call or request a consultation.]"
+      "heading": "Not sure which area fits your situation?",
+      "body": "Call the office or send a message, and an attorney will help you sort it out."
     }
   },
   "items": [
@@ -19,11 +19,11 @@
       "summary": "Closings and transactions for buyers and sellers, from contract review to the closing table.",
       "seo": {
         "title": "Real Estate Lawyer in Orland Park, IL",
-        "description": "[Under 160 characters describing this practice area and the city.]"
+        "description": "Real estate closings and transactions for buyers and sellers in Orland Park and the southwest suburbs. Arabic and English spoken."
       },
       "body": [
-        "[Practice area description, paragraph 1]",
-        "[Paragraph 2]"
+        "Buying or selling a home is one of the biggest financial decisions most people make. We represent buyers and sellers in residential real estate transactions, from reviewing the contract to attending the closing.",
+        "We review your contract and the inspection results with you, work with your lender and real estate agent, and go over the closing documents so you know what you are signing."
       ],
       "helpWith": [
         "Home purchases and sales",
@@ -32,8 +32,8 @@
       ],
       "faqs": [
         {
-          "question": "[Common question about this area]",
-          "answer": "[Answer]"
+          "question": "When should I contact a real estate attorney?",
+          "answer": "As early as possible, ideally before or right after you sign a purchase contract. In Illinois, contracts often include an attorney review period with a short deadline."
         }
       ]
     },
@@ -43,21 +43,20 @@
       "summary": "Help for people injured in accidents who need to pursue a claim against an insurance company or the party at fault.",
       "seo": {
         "title": "Personal Injury Lawyer in Orland Park, IL",
-        "description": "[Under 160 characters describing this practice area and the city.]"
+        "description": "Help for people injured in car accidents and other incidents in Orland Park and the southwest suburbs. Arabic and English spoken."
       },
       "body": [
-        "[Practice area description, paragraph 1]",
-        "[Paragraph 2]"
+        "If you were hurt because of someone else's carelessness, dealing with insurance companies can be stressful while you are trying to recover. We help injured people understand their rights and pursue their claims.",
+        "We gather the facts, handle communication with insurance companies and keep you informed about your options at each stage."
       ],
       "helpWith": [
-        "[Matter type]",
-        "[Matter type]",
-        "[Matter type]"
+        "Car accidents",
+        "Insurance claims"
       ],
       "faqs": [
         {
-          "question": "[Common question about this area]",
-          "answer": "[Answer]"
+          "question": "Is there a deadline to file a personal injury claim?",
+          "answer": "Yes. Illinois law sets deadlines for injury claims, and missing one can end your claim. Contact an attorney as soon as you can after an injury."
         }
       ]
     },
@@ -67,45 +66,43 @@
       "summary": "Divorce, separation and other family matters, handled with discretion.",
       "seo": {
         "title": "Divorce and Family Lawyer in Orland Park, IL",
-        "description": "[Under 160 characters describing this practice area and the city.]"
+        "description": "Divorce, separation, child support and other family law matters in Orland Park and the southwest suburbs. Arabic and English spoken."
       },
       "body": [
-        "[Practice area description, paragraph 1]",
-        "[Paragraph 2]"
+        "Family changes are hard. We help clients through divorce, separation and related matters such as child support, with attention to what matters most to you and your children.",
+        "We explain the process and your options in plain language, and we keep you informed as your case moves forward."
       ],
       "helpWith": [
         "Divorce and separation",
-        "Child support",
-        "[Matter type]"
+        "Child support"
       ],
       "faqs": [
         {
-          "question": "[Common question about this area]",
-          "answer": "[Answer]"
+          "question": "Do I need an attorney for a divorce in Illinois?",
+          "answer": "You are not required to have one, but an attorney can help you understand your rights and avoid costly mistakes, especially when children, property or support are involved."
         }
       ]
     },
     {
       "slug": "criminal-defense",
       "title": "Criminal Defense",
-      "summary": "Representation for people facing criminal charges. [Add the kinds of cases the firm handles.]",
+      "summary": "Representation for people facing criminal charges in the southwest suburbs.",
       "seo": {
         "title": "Criminal Defense Lawyer in Orland Park, IL",
-        "description": "[Under 160 characters describing this practice area and the city.]"
+        "description": "Criminal defense representation in Orland Park and the southwest suburbs. Arabic and English spoken."
       },
       "body": [
-        "[Practice area description, paragraph 1]",
-        "[Paragraph 2]"
+        "Being charged with a crime is frightening. We represent people facing criminal charges and help them understand the process, their rights and their options.",
+        "We review the charges and evidence with you, appear with you in court and keep you informed at each step."
       ],
       "helpWith": [
-        "[Matter type]",
-        "[Matter type]",
-        "[Matter type]"
+        "Misdemeanor charges",
+        "Felony charges"
       ],
       "faqs": [
         {
-          "question": "[Common question about this area]",
-          "answer": "[Answer]"
+          "question": "What should I do if I am charged with a crime?",
+          "answer": "Stay calm, don't discuss the case with anyone but your attorney, and contact an attorney as soon as possible, before your first court date if you can."
         }
       ]
     },
@@ -115,45 +112,43 @@
       "summary": "Guidance for homeowners facing foreclosure who want to understand their options.",
       "seo": {
         "title": "Foreclosure Lawyer in Orland Park, IL",
-        "description": "[Under 160 characters describing this practice area and the city.]"
+        "description": "Help for homeowners facing foreclosure in Orland Park and the southwest suburbs. Arabic and English spoken."
       },
       "body": [
-        "[Practice area description, paragraph 1]",
-        "[Paragraph 2]"
+        "Receiving foreclosure papers can be overwhelming. We help homeowners understand the foreclosure process in Illinois and the options that may be available to them.",
+        "The sooner you talk with an attorney, the more options you may have."
       ],
       "helpWith": [
-        "[Matter type]",
-        "[Matter type]",
-        "[Matter type]"
+        "Foreclosure lawsuits",
+        "Options for homeowners"
       ],
       "faqs": [
         {
-          "question": "[Common question about this area]",
-          "answer": "[Answer]"
+          "question": "I received foreclosure papers. What should I do?",
+          "answer": "Don't ignore them. Court papers have deadlines. Contact an attorney right away to talk about your options."
         }
       ]
     },
     {
       "slug": "business",
       "title": "Business",
-      "summary": "Legal help for business owners. [Add the kinds of business matters the firm handles.]",
+      "summary": "Legal help for small business owners in Orland Park and the southwest suburbs.",
       "seo": {
         "title": "Business Lawyer in Orland Park, IL",
-        "description": "[Under 160 characters describing this practice area and the city.]"
+        "description": "Legal help for small business owners in Orland Park and the southwest suburbs. Arabic and English spoken."
       },
       "body": [
-        "[Practice area description, paragraph 1]",
-        "[Paragraph 2]"
+        "Running a business comes with legal questions. We help small business owners with matters such as collections and business disputes.",
+        "We work to understand your business so we can give you practical advice."
       ],
       "helpWith": [
-        "[Matter type]",
-        "[Matter type]",
-        "[Matter type]"
+        "Collections",
+        "Business disputes"
       ],
       "faqs": [
         {
-          "question": "[Common question about this area]",
-          "answer": "[Answer]"
+          "question": "When should a business owner talk to an attorney?",
+          "answer": "Before signing an important contract, when a dispute comes up, or when you are making a big change to your business."
         }
       ]
     }

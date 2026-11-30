@@ -1,14 +1,32 @@
 {
-  "_help": "Text for the About page. Replace every [bracketed] value.",
-  "seo": { "title": "About the Firm | RS Legal Group and Associates", "description": "[Under 160 characters]" },
-  "heading": "[Heading for the About page]",
-  "intro": "[One or two sentences]",
-  "story": ["[Firm story, paragraph 1]", "[Paragraph 2]"],
-  "values": [
-    { "title": "[Value]", "body": "[One sentence]" },
-    { "title": "[Value]", "body": "[One sentence]" },
-    { "title": "[Value]", "body": "[One sentence]" }
+  "_help": "Text for the About page. All text is a suggestion for the attorneys to edit.",
+  "seo": {
+    "title": "About the Firm | RS Legal Group and Associates",
+    "description": "RS Legal Group and Associates has served clients in Orland Park and the southwest suburbs since 2006. Learn about the firm and its attorneys."
+  },
+  "heading": "A local firm serving the southwest suburbs since 2006",
+  "intro": "We are a small Orland Park law firm. Our clients work directly with our attorneys, in English or Arabic.",
+  "story": [
+    "Raed A. Shalabi was admitted to practice law in Illinois in 2006. Over the years the firm has grown largely through word of mouth, with many clients returning for new matters and referring family and friends.",
+    "Today the firm's two attorneys, Raed Shalabi and Fatima Abuzerr, handle real estate, personal injury, family, criminal defense, foreclosure and business matters from our office in Silver Lake Gardens in Orland Park."
   ],
-  "community": "[Optional: community involvement]",
-  "cta": { "heading": "[Closing call to action]", "body": "[One sentence]" }
+  "values": [
+    {
+      "title": "Accessible",
+      "body": "You can reach us, and we take the time to answer your questions."
+    },
+    {
+      "title": "Clear",
+      "body": "We explain your options, the process and our fees in plain language."
+    },
+    {
+      "title": "Committed",
+      "body": "We treat each matter with the care we would want for our own family."
+    }
+  ],
+  "community": "Our attorneys are fluent in Arabic and English and are proud to serve the diverse communities of the southwest suburbs.",
+  "cta": {
+    "heading": "Let's talk about your situation",
+    "body": "Call the office or send a message to request a consultation."
+  }
 }

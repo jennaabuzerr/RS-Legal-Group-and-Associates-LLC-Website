@@ -3,13 +3,13 @@
   "page": {
     "seo": {
       "title": "Our Attorneys | RS Legal Group and Associates, Orland Park, IL",
-      "description": "[Under 160 characters introducing the firm's attorneys.]"
+      "description": "Meet Raed A. Shalabi and Fatima Abuzerr, attorneys at RS Legal Group and Associates in Orland Park, Illinois."
     },
-    "heading": "[Heading for the attorneys page]",
-    "intro": "[One or two sentences about the attorneys and how they work with clients.]",
+    "heading": "Our attorneys",
+    "intro": "Both of our attorneys handle every practice area at the firm, and both speak Arabic and English.",
     "cta": {
-      "heading": "[Closing call to action]",
-      "body": "[One sentence inviting the visitor to call or request a consultation.]"
+      "heading": "Talk with one of our attorneys",
+      "body": "Call the office or send a message to request a consultation."
     }
   },
   "items": [
@@ -19,10 +19,10 @@
       "title": "Principal Attorney",
       "photo": null,
       "photoAlt": "Raed A. Shalabi, Principal Attorney",
-      "summary": "Raed Shalabi has been licensed to practice law in Illinois since 2006 and leads the firm's office in Orland Park.",
+      "summary": "Raed Shalabi was admitted to practice law in Illinois in 2006 and leads the firm's office in Orland Park.",
       "bio": [
-        "Raed A. Shalabi has been licensed to practice law in Illinois since 2006. He is the principal attorney at the firm's office in Orland Park, where he works with clients from across the southwest Chicago suburbs.",
-        "[Bio paragraph 2: how Raed works with clients, in his own words.]"
+        "Raed A. Shalabi was admitted to practice law in Illinois in 2006. He is the principal attorney at the firm's office in Orland Park, where he works with clients from across the southwest Chicago suburbs.",
+        "Clients work with Raed directly. He takes time to explain each step of the process and is fluent in Arabic and English."
       ],
       "practiceAreas": [
         "Real Estate",
@@ -43,10 +43,12 @@
         "Illinois, 2006"
       ],
       "honors": [],
-      "memberships": [
-        "[Professional association, if any]"
-      ],
-      "email": null
+      "memberships": [],
+      "email": null,
+      "languages": [
+        "English",
+        "Arabic"
+      ]
     },
     {
       "slug": "fatima-abuzerr",
@@ -56,7 +58,7 @@
       "photoAlt": "Fatima Abuzerr, Attorney",
       "summary": "Fatima Abuzerr is a civil litigation attorney who joined the firm in 2022.",
       "bio": [
-        "Fatima Abuzerr joined the firm in February 2022 and focuses on civil litigation, representing plaintiffs. Before joining the firm, she was an associate attorney at Moll Law Group.",
+        "Fatima Abuzerr joined the firm in February 2022 and focuses on civil litigation, representing plaintiffs. Before joining the firm, she was an associate attorney at Moll Law Group. She is fluent in Arabic and English.",
         "During law school she was a law intern in the felony division of the Cook County Public Defender's Office and a summer law clerk at Bock & Hatch, LLC. Before law school, she worked as a legal assistant at Codilis & Associates, P.C.",
         "She earned her J.D. in 2020 from The John Marshall Law School, now the University of Illinois Chicago School of Law. She holds a bachelor's degree in criminal justice from Saint Xavier University, with minors in psychology and Middle Eastern studies."
       ],
@@ -87,7 +89,11 @@
         "Super Lawyers Rising Stars, 2026–2027"
       ],
       "memberships": [],
-      "email": null
+      "email": null,
+      "languages": [
+        "English",
+        "Arabic"
+      ]
     }
   ]
 }

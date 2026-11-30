@@ -87,6 +87,7 @@ export function attorneySchema(attorney) {
     alumniOf: (attorney.education ?? []).map((e) => ({ '@type': 'EducationalOrganization', name: e.school })),
     memberOf: (attorney.memberships ?? []).map((m) => ({ '@type': 'Organization', name: m })),
     knowsAbout: attorney.practiceAreas,
+    knowsLanguage: attorney.languages,
   })
 }
 
