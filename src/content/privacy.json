@@ -1,0 +1,59 @@
+{
+  "_help": "Privacy Policy text. This is a DRAFT written from how the website actually works; the attorneys must review and approve it before launch. Each section has a heading and one or more paragraphs. Update 'updated' whenever the text changes, and update the 'automatic' section if analytics are added.",
+  "seo": { "title": "Privacy Policy", "description": "How RS Legal Group and Associates, LLC collects and uses information submitted through this website." },
+  "heading": "Privacy Policy",
+  "updated": "[Date the attorneys approve this policy]",
+  "intro": "This policy explains what information RS Legal Group and Associates, LLC (\"the firm\", \"we\") collects through this website and how we use it.",
+  "sections": [
+    {
+      "heading": "Information you give us",
+      "paragraphs": [
+        "When you use the contact form, we collect the information you enter: your name, email address, phone number (optional), the type of matter, and your message.",
+        "The form is delivered to the firm's email through Web3Forms, a third-party form service. Please do not include confidential or time-sensitive information in the form."
+      ]
+    },
+    {
+      "heading": "Information collected automatically",
+      "paragraphs": [
+        "Like most websites, our hosting provider may automatically record basic technical information, such as your IP address, browser type and the pages you visit, to keep the site secure and running.",
+        "This website does not currently use analytics or advertising cookies."
+      ]
+    },
+    {
+      "heading": "Maps",
+      "paragraphs": [
+        "The map on our Contact page is provided by Google Maps and only loads if you click \"Show map\". The \"Get directions\" link opens Google Maps in a new tab. When you use either one, Google's privacy policy applies."
+      ]
+    },
+    {
+      "heading": "How we use your information",
+      "paragraphs": [
+        "We use the information you send to respond to you and to decide whether we can help with your matter. We do not sell your information."
+      ]
+    },
+    {
+      "heading": "Who we share it with",
+      "paragraphs": [
+        "We share information only with the service providers that run this website and deliver the contact form, or when the law requires it."
+      ]
+    },
+    {
+      "heading": "How long we keep it",
+      "paragraphs": [
+        "[How long the firm keeps website inquiries, for example in its email or practice management system.]"
+      ]
+    },
+    {
+      "heading": "Children",
+      "paragraphs": [
+        "This website is not intended for children under 13, and we do not knowingly collect information from them."
+      ]
+    },
+    {
+      "heading": "Changes to this policy",
+      "paragraphs": [
+        "We may update this policy from time to time. The date at the top shows when it last changed."
+      ]
+    }
+  ]
+}
