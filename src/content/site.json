@@ -1,16 +1,17 @@
 {
   "_help": "Firm-wide details used in the header, footer, contact page and search-engine data. Replace every [bracketed] value. Leave a list empty ([]) to hide it. trustSignals: only add facts the attorneys confirm; delete any entry you don't need.",
-  "firmName": "[Firm name]",
-  "legalName": "[Firm legal name, e.g. ___ LLC]",
-  "tagline": "[Short tagline, e.g. practice areas and city]",
-  "phone": "[(000) 000-0000]",
+  "firmName": "RS Legal Group and Associates",
+  "legalName": "RS Legal Group and Associates, LLC",
+  "tagline": "Real estate transactions and personal injury litigation in Orland Park, Illinois.",
+  "phone": "(708) 671-0800",
   "email": "[firm email address]",
   "address": {
-    "street": "[Street address]",
-    "suite": "[Suite]",
-    "city": "[City]",
-    "state": "[State]",
-    "zip": "[ZIP]"
+    "street": "15127 73rd Ave",
+    "suite": "Ste A1",
+    "city": "Orland Park",
+    "state": "IL",
+    "zip": "60462",
+    "locatedIn": "Silver Lake Gardens"
   },
   "geo": {
     "latitude": null,
@@ -19,19 +20,24 @@
   "hours": [
     {
       "days": "Monday – Friday",
-      "open": "[9:00 AM]",
-      "close": "[5:00 PM]"
+      "open": "11:00 AM",
+      "close": "7:00 PM"
     },
     {
-      "days": "Saturday – Sunday",
+      "days": "Saturday",
+      "open": "9:00 AM",
+      "close": "5:00 PM"
+    },
+    {
+      "days": "Sunday",
       "open": null,
       "close": null,
       "note": "Closed"
     }
   ],
-  "hoursNote": "[Evening or weekend appointments available by request.]",
-  "consultationLabel": "Free consultation",
-  "serviceArea": "[City and surrounding counties]",
+  "hoursNote": "",
+  "consultationLabel": "Request a consultation",
+  "serviceArea": "[City and surrounding counties, e.g. Orland Park, Cook County and Will County]",
   "social": [],
   "trustSignals": [
     {
@@ -39,8 +45,8 @@
       "label": "[Years of combined experience]"
     },
     {
-      "value": "[State]",
-      "label": "[Bar admission(s)]"
+      "value": "Illinois",
+      "label": "Bar admission"
     },
     {
       "value": "[Name]",
@@ -52,5 +58,5 @@
     }
   ],
   "footerDisclaimer": "[Attorney advertising disclaimer text, to be provided by the attorneys.]",
-  "copyrightHolder": "[Firm legal name]"
+  "copyrightHolder": "RS Legal Group and Associates, LLC"
 }

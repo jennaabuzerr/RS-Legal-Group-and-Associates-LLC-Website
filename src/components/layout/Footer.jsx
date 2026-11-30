@@ -16,6 +16,7 @@ export default function Footer() {
             {a.street}{a.suite ? `, ${a.suite}` : ''}<br />
             {a.city}, {a.state} {a.zip}
           </address>
+          {a.locatedIn && <p className="text-sm text-navy-300">In {a.locatedIn}</p>}
           <p className="mt-4 space-y-1">
             <PhoneLink phone={site.phone} className="block font-semibold text-white no-underline hover:underline" />
             <a href={`mailto:${site.email}`} className="block text-white no-underline hover:underline">{site.email}</a>

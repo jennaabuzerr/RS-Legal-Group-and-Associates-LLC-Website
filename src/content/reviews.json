@@ -1,15 +1,78 @@
 {
-  "_help": "Client reviews shown on the Home page. Only add real reviews, copied word for word, with the reviewer's permission. Check your state bar's rules on testimonials before publishing, and keep the disclaimer below. Set 'show' to false to hide the whole section.",
+  "_help": "Client reviews shown on the Home page, copied from the firm's public Google reviews (trimmed with … where shortened). Names are first name and last initial. The attorneys should approve this list and check it against Illinois Rule 7.1 before launch. Keep the disclaimer. Update 'summary' when the Google rating changes. Set 'show' to false to hide the whole section.",
   "show": true,
   "eyebrow": "Client reviews",
-  "heading": "[Heading, e.g. What our clients say]",
-  "disclaimer": "[Testimonial disclaimer required by your state bar, e.g. that past results do not guarantee a similar outcome.]",
-  "link": { "label": "[Read more reviews on Google]", "url": null },
+  "heading": "What our clients say",
+  "disclaimer": "These reviews were posted publicly on Google by the firm's clients. Every case is different, and past results do not guarantee a similar outcome.",
+  "link": {
+    "label": "Read more reviews on Google",
+    "url": null
+  },
   "items": [
-    { "text": "[Client review text, copied exactly as written]", "author": "[Reviewer name or initials]", "rating": 5, "source": "Google" },
-    { "text": "[Client review text, copied exactly as written]", "author": "[Reviewer name or initials]", "rating": 5, "source": "Google" },
-    { "text": "[Client review text, copied exactly as written]", "author": "[Reviewer name or initials]", "rating": 5, "source": "Google" },
-    { "text": "[Client review text, copied exactly as written]", "author": "[Reviewer name or initials]", "rating": 5, "source": "Google" },
-    { "text": "[Client review text, copied exactly as written]", "author": "[Reviewer name or initials]", "rating": 5, "source": "Google" }
-  ]
+    {
+      "text": "This is the second time I am using attorney Raed Shalabi and he really came through again for me and my husband. … He was very helpful again and his staff was very friendly and his rates were still very affordable for us.",
+      "author": "Wafa M.",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "I hired Attorney Raed Shalabi for my real estate purchase. He was very friendly and efficient. He knows a great deal about the Real Estate. I can’t say enough about how professional he and his staff were.",
+      "author": "Mohammad A.",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "I chose Raed Shalabi after several people referred me to him. Raed is extremely professional and diligent. He answered all of my questions and kept me informed as to the progress of my case.",
+      "author": "Christina A.",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "I used attorney Raed Shalabi to buy my first home. I am so pleased with his services. He reviewed my contract right away and went over the inspection report right away.",
+      "author": "Ismael A.",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "Very easy to get ahold of and is very respectful of my time and is courteous. I do recommend him.",
+      "author": "Khalid M.",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "I live on the North Side but I drove all the way to Orland Park to see Raed and it was worth the drive, he helped me with a collections case and I was amazed by his knowledge and professionalism.",
+      "author": "Kociela B.",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "Mr Shalabi just attended my closing. He has been our family attorney for several years and we have always been very happy.",
+      "author": "Raied R.",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "Handled my case from start to finish and everything worked out great. My father and my brothers have all used him and have been very happy with him.",
+      "author": "Moe H.",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "This office gave me a very in depth consultation over the weekend. Really put my mind at ease and I ended up hiring him for my matter.",
+      "author": "Aris",
+      "rating": 5,
+      "source": "Google"
+    },
+    {
+      "text": "Thank you for the service, the attention provided, and the excellent customer service. A great experience, highly recommended.",
+      "author": "Cristian M. (translated from Spanish)",
+      "rating": 5,
+      "source": "Google"
+    }
+  ],
+  "summary": {
+    "average": 4.8,
+    "count": 481,
+    "source": "Google"
+  }
 }

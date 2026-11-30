@@ -35,6 +35,7 @@ export default function ContactDetails() {
                 {a.street}{a.suite ? `, ${a.suite}` : ''}<br />
                 {a.city}, {a.state} {a.zip}
               </address>
+              {a.locatedIn && <p className="text-sm text-navy-300">In {a.locatedIn}</p>}
               {directions && (
                 <a href={directions} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm font-semibold text-white hover:text-white">
                   Get directions<span className="sr-only"> (opens Google Maps in a new tab)</span>

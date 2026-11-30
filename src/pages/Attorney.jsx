@@ -80,6 +80,7 @@ export default function Attorney() {
             )}
             <CredentialList title="Education" items={education} />
             <CredentialList title="Bar admissions" items={person.barAdmissions} />
+            <CredentialList title="Recognition" items={person.honors} />
             <CredentialList title="Memberships" items={person.memberships} />
             <ConsultationCard heading={`Talk with ${person.name}`} />
           </div>
