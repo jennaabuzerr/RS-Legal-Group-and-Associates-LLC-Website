@@ -28,30 +28,37 @@ function ReviewCard({ review }) {
 }
 
 /**
- * Review cards that drift sideways in an endless loop.
+ * Review cards that drift sideways in an endless loop, in one or more rows.
+ * With rows={2} the top row moves left and the bottom row moves right.
  * Accessibility (WCAG 2.2.2): pauses on hover and keyboard focus, has a visible
- * Pause/Play button, and does not move at all for prefers-reduced-motion
- * (the row becomes a normal horizontally scrollable list instead).
- * The list is rendered twice for a seamless loop; the copy is hidden from
+ * Pause/Play button for all rows, and does not move at all for prefers-reduced-motion
+ * (each row becomes a normal horizontally scrollable list instead).
+ * Each row is rendered twice for a seamless loop; the copy is hidden from
  * screen readers so each review is announced once.
  */
-export default function ReviewsMarquee({ items, secondsPerCard = 7 }) {
+export default function ReviewsMarquee({ items, rows = 1, secondsPerCard = 7 }) {
   const [paused, setPaused] = useState(false)
   if (!items?.length) return null
-  const duration = `${items.length * secondsPerCard}s`
+  const count = Math.max(1, Math.min(rows, items.length))
+  const groups = Array.from({ length: count }, (_, r) => items.filter((_, i) => i % count === r))
 
   return (
-    <div className="reviews-marquee group/marquee relative" data-paused={paused || undefined}>
-      <div className="reviews-viewport reviews-fade overflow-hidden">
-        <div className="reviews-track flex w-max gap-6 py-2" style={{ '--marquee-duration': duration }}>
-          <ul className="flex gap-6" aria-label="Client reviews">
-            {items.map((r, i) => <li key={i}><ReviewCard review={r} /></li>)}
-          </ul>
-          <ul className="reviews-copy flex gap-6" aria-hidden="true">
-            {items.map((r, i) => <li key={i}><ReviewCard review={r} /></li>)}
-          </ul>
+    <div className="reviews-marquee group/marquee relative space-y-6" data-paused={paused || undefined}>
+      {groups.map((group, r) => (
+        <div key={r} className="reviews-viewport reviews-fade overflow-hidden">
+          <div
+            className={`reviews-track flex w-max gap-6 py-2 ${r % 2 ? 'reviews-reverse' : ''}`}
+            style={{ '--marquee-duration': `${group.length * secondsPerCard}s` }}
+          >
+            <ul className="flex gap-6" aria-label={count > 1 ? `Client reviews, row ${r + 1}` : 'Client reviews'}>
+              {group.map((rev, i) => <li key={i}><ReviewCard review={rev} /></li>)}
+            </ul>
+            <ul className="reviews-copy flex gap-6" aria-hidden="true">
+              {group.map((rev, i) => <li key={i}><ReviewCard review={rev} /></li>)}
+            </ul>
+          </div>
         </div>
-      </div>
+      ))}
       <div className="reviews-controls mt-6 flex justify-end">
         <button
           type="button"
