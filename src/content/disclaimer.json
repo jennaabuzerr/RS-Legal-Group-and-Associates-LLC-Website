@@ -1,0 +1,45 @@
+{
+  "_help": "Disclaimer text. This is a DRAFT; the attorneys must review and approve it before launch, including which attorney is named as responsible for the website's content (Illinois Rule 7.2).",
+  "seo": { "title": "Disclaimer", "description": "Important information about the content of the RS Legal Group and Associates, LLC website." },
+  "heading": "Disclaimer",
+  "updated": "[Date the attorneys approve this disclaimer]",
+  "intro": "Please read this before relying on anything on this website.",
+  "sections": [
+    {
+      "heading": "Attorney advertising",
+      "paragraphs": [
+        "This website may be considered attorney advertising under the Illinois Rules of Professional Conduct. [Name of the attorney responsible for this website's content] is responsible for its content."
+      ]
+    },
+    {
+      "heading": "Not legal advice",
+      "paragraphs": [
+        "The information on this website is for general information only. It is not legal advice, and it may not reflect the most current law. Every situation is different, so please speak with an attorney about your specific matter."
+      ]
+    },
+    {
+      "heading": "No attorney-client relationship",
+      "paragraphs": [
+        "Using this website, calling the office or sending a message through the contact form does not create an attorney-client relationship. That relationship begins only after the firm agrees to represent you, usually in writing. Please do not send confidential information until then."
+      ]
+    },
+    {
+      "heading": "Reviews and past results",
+      "paragraphs": [
+        "Client reviews on this website were posted publicly by clients. Every case is different, and past results do not guarantee a similar outcome."
+      ]
+    },
+    {
+      "heading": "Licensing",
+      "paragraphs": [
+        "The firm's attorneys are licensed to practice law in Illinois. Listing a practice area does not mean that any attorney is certified as a specialist in that area."
+      ]
+    },
+    {
+      "heading": "Links to other websites",
+      "paragraphs": [
+        "Links to other websites, such as Google, are provided for convenience. The firm is not responsible for their content or privacy practices."
+      ]
+    }
+  ]
+}
