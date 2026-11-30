@@ -25,7 +25,7 @@ export default function Faq() {
 
       <JsonLd data={faqSchema(faq.items)} />
 
-      <CtaBanner heading={faq.cta.heading} body={faq.cta.body} />
+      <CtaBanner heading={faq.cta.heading} body={faq.cta.body} tone="white" />
     </>
   )
 }

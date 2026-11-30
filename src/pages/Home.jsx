@@ -87,7 +87,7 @@ export default function Home() {
           )}
         </Section>
       )}
-      <CtaBanner {...home.cta} />
+      <CtaBanner {...home.cta} tone={reviews.show ? 'tint' : 'light'} />
     </>
   )
 }

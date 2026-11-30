@@ -73,7 +73,7 @@ export default function PracticeArea() {
         </Section>
       )}
 
-      <CtaBanner heading={practiceAreas.page.cta.heading} body={practiceAreas.page.cta.body} />
+      <CtaBanner heading={practiceAreas.page.cta.heading} body={practiceAreas.page.cta.body} tone={others.length > 0 ? 'tint' : 'white'} />
     </>
   )
 }
