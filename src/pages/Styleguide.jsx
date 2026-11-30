@@ -77,7 +77,7 @@ export default function Styleguide() {
       <Section tone="white" labelledBy="buttons">
         <Heading id="buttons">Buttons</Heading>
         <div className="mt-8 flex flex-wrap items-center gap-4">
-          <Button to="/contact">Free consultation</Button>
+          <Button to="/contact">Request a consultation</Button>
           <Button variant="secondary" to="tel:+10000000000">Call [phone]</Button>
           <Button variant="outline" to="/practice-areas">Practice areas</Button>
           <Button size="sm">Small</Button>
@@ -90,7 +90,7 @@ export default function Styleguide() {
         <Heading id="dark" eyebrow="On navy">Dark band</Heading>
         <p className="mt-4 max-w-prose text-navy-100">Used for the closing call to action and the footer.</p>
         <div className="mt-8 flex flex-wrap gap-4">
-          <Button variant="light" to="/contact">Free consultation</Button>
+          <Button variant="light" to="/contact">Request a consultation</Button>
           <Button variant="outline-light" to="tel:+10000000000">Call [phone]</Button>
         </div>
       </Section>

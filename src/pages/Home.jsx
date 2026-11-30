@@ -68,9 +68,16 @@ export default function Home() {
         <Section tone="tint" labelledBy="reviews-heading">
           <div className="mb-12 max-w-2xl">
             <Heading id="reviews-heading" eyebrow={reviews.eyebrow}>{reviews.heading}</Heading>
+            {reviews.summary && (
+              <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-lg text-ink">
+                <span className="font-serif text-3xl font-semibold text-navy-900">{reviews.summary.average}</span>
+                <span aria-hidden="true" className="text-xl tracking-widest text-burgundy-700">★★★★★</span>
+                <span>Average from {reviews.summary.count} {reviews.summary.source} reviews</span>
+              </p>
+            )}
           </div>
           <ReviewsMarquee items={reviews.items} />
-          <p className="mt-8 text-center text-lg">{reviews.disclaimer}</p>
+          <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-muted">{reviews.disclaimer}</p>
           {reviews.link.url && (
             <div className="mt-6">
               <Button to={reviews.link.url} variant="outline">{reviews.link.label}</Button>
