@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 // Simple line icons, one per practice area slug; unknown slugs get the scales.
-const icons = {
+export const practiceIcons = {
   'real-estate': <path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" />,
   'personal-injury': <path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z" />,
   'divorce-and-family': <><circle cx="8" cy="8" r="3" /><circle cx="16" cy="8" r="3" /><path d="M2 20c0-3 3-5 6-5s6 2 6 5M12 20c0-3 2-5 4-5s6 2 6 5" /></>,
@@ -24,7 +24,7 @@ export default function PracticeAreaGrid({ items, headingLevel = 3 }) {
           >
             <span className={`grid size-14 place-items-center rounded-xl ${tints[i % tints.length]} text-white transition-transform duration-300 group-hover:scale-105`}>
               <svg aria-hidden="true" viewBox="0 0 24 24" className="size-7" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                {icons[area.slug] ?? icons.default}
+                {practiceIcons[area.slug] ?? practiceIcons.default}
               </svg>
             </span>
             <H className="mt-6 font-serif text-[1.75rem] leading-tight font-semibold text-navy-900 transition-colors group-hover:text-burgundy-700">{area.title}</H>
