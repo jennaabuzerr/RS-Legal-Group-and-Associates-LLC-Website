@@ -9,6 +9,7 @@ import Section from '../components/ui/Section.jsx'
 import Heading from '../components/ui/Heading.jsx'
 import Button from '../components/ui/Button.jsx'
 import Hero from '../components/sections/Hero.jsx'
+import PracticeStrip from '../components/sections/PracticeStrip.jsx'
 import TrustBar from '../components/sections/TrustBar.jsx'
 import PracticeAreaGrid from '../components/sections/PracticeAreaGrid.jsx'
 import AttorneyGrid from '../components/sections/AttorneyGrid.jsx'
@@ -24,6 +25,7 @@ export default function Home() {
       <JsonLd data={legalServiceSchema({ practiceAreas: practiceAreas.items, attorneys: attorneys.items })} />
 
       <Hero {...home.hero} />
+      <PracticeStrip items={practiceAreas.items} />
       <TrustBar items={site.trustSignals} />
 
       <Section labelledBy="pa-heading">
@@ -76,7 +78,7 @@ export default function Home() {
               </p>
             )}
           </div>
-          <ReviewsMarquee items={reviews.items} />
+          <ReviewsMarquee items={reviews.items} rows={2} />
           <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-muted">{reviews.disclaimer}</p>
           {reviews.link.url && (
             <div className="mt-6">

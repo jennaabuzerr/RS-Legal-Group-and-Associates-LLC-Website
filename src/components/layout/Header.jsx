@@ -6,12 +6,10 @@ import Button from '../ui/Button.jsx'
 import PhoneLink from '../ui/PhoneLink.jsx'
 import PhoneIcon from './PhoneIcon.jsx'
 
-// Burgundy underline slides in on hover/focus and stays on the current page.
+// Rounded pill highlight on hover/focus; the current page stays filled in navy.
 const navLinkClass = ({ isActive }) =>
-  `relative py-2 text-[0.95rem] font-medium whitespace-nowrap no-underline transition-colors duration-200 ` +
-  `after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:bg-burgundy-700 ` +
-  `after:transition-transform after:duration-300 hover:after:scale-x-100 focus-visible:after:scale-x-100 ${
-    isActive ? 'text-burgundy-700 after:scale-x-100' : 'text-navy-900 hover:text-burgundy-700 after:scale-x-0'
+  `rounded-full px-4 py-2 text-[0.95rem] font-medium whitespace-nowrap no-underline transition-colors duration-200 ${
+    isActive ? 'bg-navy-900 text-white hover:text-white' : 'text-navy-900 hover:bg-navy-100 hover:text-navy-900'
   }`
 
 export default function Header() {
@@ -68,7 +66,7 @@ export default function Header() {
         </Link>
 
         <nav aria-label="Main" className="hidden lg:block">
-          <ul className="flex items-center gap-6 xl:gap-5">
+          <ul className="flex items-center gap-1">
             {nav.main.map((item) => (
               <li key={item.to}><NavLink to={item.to} className={navLinkClass}>{item.label}</NavLink></li>
             ))}

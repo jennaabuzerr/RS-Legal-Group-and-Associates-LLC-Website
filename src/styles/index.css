@@ -135,6 +135,21 @@
 @keyframes reviews-scroll {
   to { transform: translateX(calc(-50% - 0.75rem)); }
 }
+/* Second row runs the other way. */
+.motion .reviews-track.reviews-reverse { animation-direction: reverse; }
+
+/* ---------- Practice area strip (Home) ----------
+   Scrolls continuously and, by design, does not pause on hover. Static for reduced motion. */
+.motion .practice-strip-track { animation: strip-scroll var(--strip-duration, 30s) linear infinite; }
+@keyframes strip-scroll { to { transform: translateX(-50%); } }
+html:not(.motion) .practice-strip-track { width: auto; flex-wrap: wrap; justify-content: center; padding-inline: 1rem; }
+html:not(.motion) .practice-strip-track > ul + ul { display: none; }
+html:not(.motion) .practice-strip-track > ul { flex-wrap: wrap; justify-content: center; row-gap: 0.5rem; }
+
+/* ---------- Hero entrance ---------- */
+.motion .hero-in { animation: hero-in 800ms cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: var(--hero-delay, 0ms); }
+@keyframes hero-in { from { opacity: 0; transform: translateY(16px); } }
+@media (prefers-reduced-motion: reduce) { .hero-video { display: none; } }
 
 /* No motion (reduced-motion or no JS): a normal swipeable row, no duplicate, no button. */
 html:not(.motion) .reviews-viewport { overflow-x: auto; mask-image: none; scroll-snap-type: x mandatory; }

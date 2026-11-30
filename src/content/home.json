@@ -5,11 +5,13 @@
     "description": "Orland Park law firm serving clients since 2006 in real estate, personal injury, family, criminal defense, foreclosure and business matters."
   },
   "hero": {
-    "eyebrow": "Orland Park, Illinois",
-    "heading": "Straightforward legal help from attorneys who know your community",
-    "subheading": "Since 2006 we have helped families and businesses in Orland Park and the southwest suburbs with real estate, injury, family and criminal matters. We speak Arabic and English.",
+    "eyebrow": "Orland Park, Illinois · Since 2006 · العربية و English",
+    "heading": "Legal help from attorneys who know your community.",
+    "subheading": "Real estate, injury, family and criminal matters for families and businesses across the southwest suburbs.",
     "image": null,
-    "imageAlt": "The attorneys of RS Legal Group and Associates"
+    "video": null,
+    "imageAlt": "The attorneys of RS Legal Group and Associates",
+    "_mediaHelp": "Optional background: put a photo in public/images/ and set image to e.g. /images/hero.jpg. For a short silent video loop, put an .mp4 in public/videos/ and set video to e.g. /videos/office.mp4 (keep it under about 5 MB); image is then used as its poster."
   },
   "intro": {
     "eyebrow": "About the firm",
