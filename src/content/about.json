@@ -10,6 +10,32 @@
     "Raed A. Shalabi was admitted to practice law in Illinois in 2006. Over the years the firm has grown largely through word of mouth, with many clients returning for new matters and referring family and friends.",
     "Today the firm's two attorneys, Raed Shalabi and Fatima Abuzerr, handle real estate, personal injury, family, criminal defense, foreclosure and business matters from our office in Silver Lake Gardens in Orland Park."
   ],
+  "timeline": {
+    "_help": "Milestones shown beside the story. Only confirmed dates.",
+    "heading": "Our story so far",
+    "items": [
+      {
+        "year": "2006",
+        "text": "Raed A. Shalabi is admitted to practice law in Illinois."
+      },
+      {
+        "year": "2022",
+        "text": "Fatima Abuzerr joins the firm, focusing on civil litigation."
+      },
+      {
+        "year": "2026",
+        "text": "Fatima is named to the Super Lawyers Rising Stars list for 2026–2027."
+      },
+      {
+        "year": "Today",
+        "text": "Two attorneys handle six practice areas from our office in Silver Lake Gardens."
+      }
+    ]
+  },
+  "quote": {
+    "_help": "Author of a review in reviews.json to feature on this page.",
+    "author": "Raied R."
+  },
   "values": [
     {
       "title": "Accessible",
@@ -24,7 +50,11 @@
       "body": "We treat each matter with the care we would want for our own family."
     }
   ],
-  "community": "Our attorneys are fluent in Arabic and English and are proud to serve the diverse communities of the southwest suburbs.",
+  "community": {
+    "heading": "Serving our community",
+    "eyebrow": "English · العربية",
+    "body": "Our attorneys are fluent in Arabic and English and are proud to serve the diverse communities of the southwest suburbs."
+  },
   "cta": {
     "heading": "Let's talk about your situation",
     "body": "Call the office or send a message to request a consultation."
