@@ -16,7 +16,8 @@ npm run preview              # serve dist/ locally
 
 ## Where things live
 
-- `src/content/*.json`: all editable text (see `CONTENT-GUIDE.md`, added later).
+- `src/content/*.json`: all editable text. Each file starts with a `_help` note.
+- `docs/launch-checklist.md`: everything to do before going live.
 - `src/components/`: layout, UI primitives, page sections, forms, SEO helpers.
 - `src/pages/`: one component per page type.
 - `src/routes.jsx`: route table; dynamic pages are generated from the content files.
