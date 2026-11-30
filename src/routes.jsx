@@ -11,6 +11,7 @@ import attorneys from './content/attorneys.json'
 import About from './pages/About.jsx'
 import Faq from './pages/Faq.jsx'
 import Contact from './pages/Contact.jsx'
+import ThankYou from './pages/ThankYou.jsx'
 import LegalPage from './pages/LegalPage.jsx'
 import privacy from './content/privacy.json'
 import disclaimer from './content/disclaimer.json'
@@ -38,6 +39,7 @@ export const routes = [
       { path: 'about', element: <About /> },
       { path: 'faq', element: <Faq /> },
       { path: 'contact', element: <Contact /> },
+      { path: 'contact/thank-you', element: <ThankYou /> },
       { path: 'privacy-policy', element: <LegalPage content={privacy} path="/privacy-policy" /> },
       { path: 'disclaimer', element: <LegalPage content={disclaimer} path="/disclaimer" /> },
       { path: 'styleguide', element: <Styleguide /> },
