@@ -22,7 +22,7 @@
     {
       "heading": "Maps",
       "paragraphs": [
-        "The map on our Contact page is provided by Google Maps and only loads if you click \"Show map\". The \"Get directions\" link opens Google Maps in a new tab. When you use either one, Google's privacy policy applies."
+        "The map on our Contact page is provided by Google Maps and loads when you open that page, so Google may receive basic information such as your IP address. The \"Get directions\" link opens Google Maps in a new tab. Google's privacy policy applies to both."
       ]
     },
     {
