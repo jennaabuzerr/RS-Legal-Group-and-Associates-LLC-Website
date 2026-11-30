@@ -1,12 +1,11 @@
 import about from '../content/about.json'
-import attorneys from '../content/attorneys.json'
 import Seo from '../components/seo/Seo.jsx'
 import Section from '../components/ui/Section.jsx'
 import Heading from '../components/ui/Heading.jsx'
 import Prose from '../components/ui/Prose.jsx'
 import Card from '../components/ui/Card.jsx'
 import PageHeader from '../components/sections/PageHeader.jsx'
-import AttorneyGrid from '../components/sections/AttorneyGrid.jsx'
+import Button from '../components/ui/Button.jsx'
 import CtaBanner from '../components/sections/CtaBanner.jsx'
 
 export default function About() {
@@ -41,10 +40,13 @@ export default function About() {
         </div>
       </Section>
 
-      <Section tone="white" labelledBy="team-heading">
-        <Heading id="team-heading" level={2}>Our attorneys</Heading>
-        <div className="mt-10">
-          <AttorneyGrid items={attorneys.items} />
+      <Section tone="white" labelledBy="community-heading">
+        <div className="max-w-2xl">
+          <Heading id="community-heading" level={2}>Serving our community</Heading>
+          <p className="mt-4 text-lg text-ink">{about.community}</p>
+          <div className="mt-8">
+            <Button to="/attorneys" variant="outline">Meet our attorneys</Button>
+          </div>
         </div>
       </Section>
 
