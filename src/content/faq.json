@@ -1,47 +1,47 @@
 {
-  "_help": "Text for the FAQ page. Replace every [bracketed] value.",
+  "_help": "Text for the FAQ page. All answers are suggestions for the attorneys to edit.",
   "seo": {
     "title": "Frequently Asked Questions | RS Legal Group and Associates",
-    "description": "[Under 160 characters]"
+    "description": "Answers to common questions about working with RS Legal Group and Associates in Orland Park, Illinois."
   },
-  "heading": "[Heading for the FAQ page]",
-  "intro": "[One or two sentences]",
+  "heading": "Frequently asked questions",
+  "intro": "Here are answers to questions we often hear. If yours isn't here, call the office.",
   "cta": {
-    "heading": "[Call to Action Heading]",
-    "body": "[Call to Action Body]"
+    "heading": "Still have a question?",
+    "body": "Call the office or send a message, and we'll be glad to help."
   },
   "items": [
     {
-      "question": "[Question]",
-      "answer": "[Answer]"
+      "question": "What kinds of cases does the firm handle?",
+      "answer": "We handle real estate closings and transactions, personal injury, divorce and family matters, criminal defense, foreclosure and business matters."
     },
     {
-      "question": "[Question]",
-      "answer": "[Answer]"
+      "question": "Do your attorneys speak Arabic?",
+      "answer": "Yes. Both of our attorneys are fluent in Arabic and English."
     },
     {
-      "question": "[Question, e.g. about what happens at a first consultation]",
-      "answer": "[Answer]"
+      "question": "What happens at a first consultation?",
+      "answer": "An attorney will listen to your situation, ask questions, explain your options and tell you what the next steps would be."
     },
     {
-      "question": "[Question, e.g. about how fees work]",
-      "answer": "[Answer]"
+      "question": "How do your fees work?",
+      "answer": "It depends on the type of matter. We will explain how fees work for your situation before you decide to hire us."
     },
     {
-      "question": "[Question, e.g. about what to bring to the first meeting]",
-      "answer": "[Answer]"
+      "question": "What should I bring to the first meeting?",
+      "answer": "Bring any documents related to your matter, such as contracts, court papers, letters, insurance information or photos, and a list of your questions."
     },
     {
-      "question": "[Question, e.g. about how long a typical matter takes]",
-      "answer": "[Answer]"
+      "question": "How long will my matter take?",
+      "answer": "Every matter is different. We'll give you a realistic idea of the timeline once we understand your situation, and update you if it changes."
     },
     {
-      "question": "[Question, e.g. about how the firm keeps clients updated]",
-      "answer": "[Answer]"
+      "question": "How will I know what's happening with my case?",
+      "answer": "We keep clients informed as their matter moves forward, and you can call the office whenever you have a question."
     },
     {
-      "question": "[Question, e.g. about which areas or courts the firm serves]",
-      "answer": "[Answer]"
+      "question": "Which areas do you serve?",
+      "answer": "Our office is in Orland Park, and we work with clients throughout the southwest Chicago suburbs, including Cook County and Will County."
     }
   ]
 }

@@ -1,46 +1,58 @@
 {
-  "_help": "Text for the Home page. Replace every [bracketed] value.",
+  "_help": "Text for the Home page. All text is a suggestion for the attorneys to edit.",
   "seo": {
-    "title": "[Practice area] Lawyers in Orland Park, IL | RS Legal Group and Associates",
-    "description": "[One or two sentences, under 160 characters: who the firm helps, with what, and where. Include the city.]"
+    "title": "Orland Park Lawyers for Real Estate, Injury & Family Law | RS Legal Group and Associates",
+    "description": "Orland Park law firm serving clients since 2006 in real estate, personal injury, family, criminal defense, foreclosure and business matters."
   },
   "hero": {
     "eyebrow": "Orland Park, Illinois",
-    "heading": "[Clear promise in a few words, e.g. what the firm helps people do]",
-    "subheading": "[One or two sentences on who the firm serves and what makes working with them different.]",
+    "heading": "Straightforward legal help from attorneys who know your community",
+    "subheading": "Since 2006 we have helped families and businesses in Orland Park and the southwest suburbs with real estate, injury, family and criminal matters. We speak Arabic and English.",
     "image": null,
-    "imageAlt": "[Describe the photo, e.g. the attorneys in their office]"
+    "imageAlt": "The attorneys of RS Legal Group and Associates"
   },
   "intro": {
     "eyebrow": "About the firm",
-    "heading": "[Short heading about the firm's approach]",
+    "heading": "Personal attention, plain answers",
     "body": [
-      "[A short paragraph introducing the firm: how long it has served the community and how the attorneys work with clients.]",
-      "[A second short paragraph, optional.]"
+      "Since 2006, our office in Orland Park has worked with individuals, families and small businesses across the southwest Chicago suburbs. Many of our clients come to us through referrals from friends and family.",
+      "When you work with us, you talk directly with an attorney. We explain your options in plain language, in English or Arabic, and keep you informed as your matter moves forward."
     ],
-    "link": { "label": "More about the firm", "to": "/about" }
+    "link": {
+      "label": "More about the firm",
+      "to": "/about"
+    }
   },
   "practiceAreas": {
     "eyebrow": "Practice areas",
     "heading": "How we can help",
-    "intro": "[One sentence introducing the firm's practice areas.]"
+    "intro": "From buying a home to dealing with an injury, a family change or a criminal charge, we can help you understand your options."
   },
   "attorneys": {
     "eyebrow": "Our attorneys",
-    "heading": "[Heading for the attorneys section]",
-    "intro": "[One sentence introducing the attorneys.]"
+    "heading": "Meet the attorneys",
+    "intro": "Two attorneys who handle every practice area at the firm, and both speak Arabic and English."
   },
   "process": {
     "eyebrow": "What to expect",
     "heading": "What happens when you contact us",
     "steps": [
-      { "title": "[Reach out]", "body": "[Call or send the form. Say how quickly the firm responds.]" },
-      { "title": "[First consultation]", "body": "[What happens in the first conversation and how long it takes.]" },
-      { "title": "[A clear plan]", "body": "[What the client leaves with: options, next steps, fees explained.]" }
+      {
+        "title": "Reach out",
+        "body": "Call the office or send the contact form. Tell us briefly what is going on."
+      },
+      {
+        "title": "Talk with an attorney",
+        "body": "We'll schedule a consultation to understand your situation and answer your questions."
+      },
+      {
+        "title": "A clear plan",
+        "body": "You leave knowing your options, the next steps and how fees will work."
+      }
     ]
   },
   "cta": {
-    "heading": "[Closing call to action, e.g. Talk to an attorney today]",
-    "body": "[One sentence encouraging the visitor to call or request a consultation.]"
+    "heading": "Talk with an attorney",
+    "body": "Call the office or send us a message, and we'll help you figure out your next step."
   }
 }

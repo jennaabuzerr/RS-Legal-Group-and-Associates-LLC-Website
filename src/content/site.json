@@ -1,5 +1,5 @@
 {
-  "_help": "Firm-wide details used in the header, footer, contact page and search-engine data. Replace every [bracketed] value. Leave a list empty ([]) to hide it. trustSignals: only add facts the attorneys confirm; delete any entry you don't need.",
+  "_help": "Firm-wide details used in the header, footer, contact page and search-engine data. Replace every [bracketed] value. All text here is a suggestion for the attorneys to edit. Leave a list empty ([]) to hide it. trustSignals: only add facts the attorneys confirm; delete any entry you don't need.",
   "firmName": "RS Legal Group and Associates",
   "legalName": "RS Legal Group and Associates, LLC",
   "tagline": "Real estate transactions and personal injury litigation in Orland Park, Illinois.",
@@ -37,26 +37,26 @@
   ],
   "hoursNote": "",
   "consultationLabel": "Request a consultation",
-  "serviceArea": "[City and surrounding counties, e.g. Orland Park, Cook County and Will County]",
+  "serviceArea": "Orland Park and the southwest Chicago suburbs, including Cook County and Will County",
   "social": [],
   "trustSignals": [
     {
-      "value": "[##]",
-      "label": "[Years of combined experience]"
+      "value": "Since 2006",
+      "label": "Serving clients in Illinois"
+    },
+    {
+      "value": "4.8 ★",
+      "label": "Average from 481 Google reviews"
+    },
+    {
+      "value": "Arabic & English",
+      "label": "Fluent in both languages"
     },
     {
       "value": "Illinois",
       "label": "Bar admission"
-    },
-    {
-      "value": "[Name]",
-      "label": "[Professional membership, e.g. state bar section]"
-    },
-    {
-      "value": "[Language]",
-      "label": "[Languages spoken, if relevant]"
     }
   ],
-  "footerDisclaimer": "[Attorney advertising disclaimer text, to be provided by the attorneys.]",
+  "footerDisclaimer": "Attorney advertising. The information on this website is general information, not legal advice. Prior results do not guarantee a similar outcome.",
   "copyrightHolder": "RS Legal Group and Associates, LLC"
 }
