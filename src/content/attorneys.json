@@ -32,13 +32,7 @@
         "Foreclosure",
         "Business"
       ],
-      "education": [
-        {
-          "school": "[Law school]",
-          "degree": "J.D.",
-          "year": "[Year]"
-        }
-      ],
+      "education": [],
       "barAdmissions": [
         "Illinois, 2006"
       ],
