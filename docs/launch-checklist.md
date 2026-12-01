@@ -46,7 +46,7 @@ Keep the logins in the firm's password manager, not only in someone's personal e
   ```bash
   grep -rn "\[" src/content/*.json | grep -v _help
   ```
-- [ ] **Firm:** send the headshots, attorney emails, Raed's education, the hero photo and the text for each practice area page.
+- [ ] **Firm:** send the headshots, attorney emails, the hero photo and the text for each practice area page.
 - [ ] **Jenna:** add `public/images/og-default.jpg`, the image shown when the site is shared (1200 × 630 px, e.g. the logo on navy).
 - [ ] **Jenna:** fill in `serviceArea` and the trust bar items in `site.json`, or remove the trust bar items the firm doesn't want.
 - [ ] **Firm:** provide the footer attorney-advertising text (`footerDisclaimer` in `site.json`).
